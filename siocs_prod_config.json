@@ -1,0 +1,18 @@
+{
+  "vault": {
+    "address": "https://vault-use1.wdprapps.disney.com",
+    "role": "cast-simba-batch-use1-prod",
+    "base_path": "secret/cast/simba/batch/us-east-1/prod",
+    "secret_key": "SIOCS_INT_SERVICES_CLIENTSECRET"
+  },
+  "auth": {
+    "url": "https://idcs-e6c7d58585b54497ba034fd963850756.identity.oraclecloud.com/oauth2/v1/token",
+    "client_id": "RGBU_SIOCS_PRD2_EICS_FTS_INT_APPID",
+    "grant_type": "client_credentials",
+    "scope": "rgbu:siocs:integration-PRD2"
+  },
+  "batch": {
+    "url": "https://rex.retail.us-ashburn-1.ocs.oraclecloud.com/rgbu-rex-wdpr-prd2-siocs/siocs-int-services/api/batches",
+    "jobName": "WarehouseClosedContainers_PurgeJob"
+  }
+}
